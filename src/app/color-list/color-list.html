@@ -1,0 +1,14 @@
+<div class="container">
+  <h1>Guess the Color!</h1>
+  <p>
+    Target color:
+    <span class="hex">{{ targetColor }}</span>
+  </p>
+  <div class="colors-wrapper">
+    <div *ngFor="let c of colors; let i = index" (click)="choose(i)">
+      <app-color [color]="c" [isCorrect]="isCorrect(i)">
+      </app-color>
+    </div>
+  </div>
+  <button (click)="newGame()">New Game</button>
+</div>

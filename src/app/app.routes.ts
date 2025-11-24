@@ -1,3 +1,5 @@
 import { Routes } from '@angular/router';
-
-export const routes: Routes = [];
+import { ColorListComponent } from './color-list/color-list';
+export const routes: Routes = [
+  { path: '', component: ColorListComponent }
+];
